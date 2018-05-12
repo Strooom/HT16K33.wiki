@@ -1,6 +1,6 @@
-May 12 201 - Arduino Day!
+May 12 2018 - Arduino Day!
 
-a few weeks ago I was requested to build a prototype for a timing device with 6 timers and counters, each with their own display. It was not the famous 'back-to-the-future' clock, but it was something close...
+A few weeks ago I was requested to build a prototype for a timing device with 6 timers and counters, each with their own display. It was not the famous 'back-to-the-future' clock, but it was something close...
 
 ![Back to the Future Clock](https://github.com/Strooom/HT16K33/blob/master/extras/images/back-to-the-future.jpg)
 
