@@ -6,7 +6,7 @@ a few weeks ago I was requested to build a prototype for a timing device with 6 
 
 My customer ordered the parts from [Adafruit](https://www.adafruit.com/product/879).
 
-![Adafruit 4-digit 7-segment display](https://github.com/Strooom/HT16K33/blob/master/extras/images/4-digit%207-segment%20HT16K33-driver.jpg)
+![4-digit 7-segment Display by Adafruit](https://github.com/Strooom/HT16K33/blob/master/extras/images/4-digit%207-segment%20HT16K33-driver.jpg)
 
 It turned out to be an elegant solution, as with these devices you can easily hook up to 8 displays on a single I2C bus.
 
